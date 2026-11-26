@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f4">
+  <meta name="description" content="A little confession, made with sincerity.">
+  <title>A Little Confession for Lica ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page">
+    <nav class="topbar"><span class="tiny-heart">♡</span><span>something from my heart</span><span class="tiny-heart">♡</span></nav>
+
+    <section class="hero card" id="home">
+      <div class="eyebrow"><span class="sparkle">✦</span> A LITTLE NOTE FOR SOMEONE SPECIAL <span class="sparkle">✦</span></div>
+      <div class="flower" aria-hidden="true">🌷</div>
+      <h1>Hi, Lica<span class="pink">.</span></h1>
+      <p class="hero-copy">I made something small for you.<br>There's something I've been wanting to say.</p>
+      <button class="primary-btn" id="openLetter">Open my little confession <span>♡</span></button>
+      <div class="scroll-note">TAKE YOUR TIME <span>↓</span></div>
+    </section>
+
+    <section class="letter-section hidden" id="letterSection">
+      <div class="section-label">A FEW WORDS, JUST FOR YOU</div>
+      <article class="letter card">
+        <div class="letter-top"><span>♡</span><span>to: Lica</span><span>♡</span></div>
+        <h2>There's something<br>I'd like you to know.</h2>
+        <div class="letter-body" id="letterBody">
+          <p>Hai, Lica.</p>
+          <p>Aku mungkin nggak selalu tahu cara terbaik buat mengungkapkan sesuatu. Tapi kali ini, aku ingin jujur tentang apa yang aku rasakan.</p>
+          <p>Aku senang bisa mengenal kamu. Ada hal sederhana dari dirimu yang membuat hari-hariku terasa lebih menyenangkan. Dan semakin ke sini, aku sadar kalau perasaanku ke kamu bukan sekadar biasa.</p>
+          <p>Aku suka kamu, Lica.</p>
+          <p>Aku nggak ingin membuatmu merasa harus menjawab sesuatu dengan terburu-buru. Aku cuma ingin menyampaikan perasaanku dengan tulus, dan apa pun jawabanmu, aku akan menghargainya.</p>
+          <p class="signoff">— someone who likes you <span>♡</span></p>
+        </div>
+      </article>
+      <div class="question-card card">
+        <div class="little-flower">💗</div>
+        <p class="question-kicker">SO, HERE'S MY QUESTION...</p>
+        <h2>Lica, would you<br>like to be my girlfriend?</h2>
+        <p class="question-sub">No pressure. Your honest answer means a lot.</p>
+        <div class="answer-actions">
+          <button class="yes-btn" id="yesBtn">Yes, I'd love to! ♡</button>
+          <button class="maybe-btn" id="noBtn">I need some time</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="result card hidden" id="result">
+      <div class="result-icon" id="resultIcon">💗</div>
+      <p class="eyebrow">A MESSAGE FOR LICA</p>
+      <h2 id="resultTitle">Thank you for being honest.</h2>
+      <p id="resultText">Whatever your answer is, thank you for taking the time to read this.</p>
+      <button class="text-btn" id="backBtn">Read it again ↗</button>
+    </section>
+
+    <footer>made with sincerity <span>♡</span></footer>
+  </main>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
